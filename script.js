@@ -1,38 +1,62 @@
-document.addEventListener('DOMContentLoaded', () => {
-  const menuToggle = document.getElementById('menuToggle');
-  const navLinks = document.getElementById('navLinks');
+/* Mobile navigation, scroll state, reveal animations and footer year */
+document.addEventListener("DOMContentLoaded", () => {
+  const header = document.querySelector(".site-header");
+  const menuToggle = document.getElementById("menuToggle");
+  const siteNav = document.getElementById("siteNav");
+  const navLinks = [...document.querySelectorAll(".nav-link")];
+  const sections = [...document.querySelectorAll("main section[id]")];
+  const year = document.getElementById("year");
 
-  const setBars = (open) => {
-    const bars = menuToggle.querySelectorAll('span');
-    bars[0].style.transform = open ? 'rotate(45deg) translate(5px, 5px)' : 'none';
-    bars[1].style.opacity = open ? '0' : '1';
-    bars[2].style.transform = open ? 'rotate(-45deg) translate(6px, -6px)' : 'none';
+  if (year) year.textContent = new Date().getFullYear();
+
+  const closeMenu = () => {
+    siteNav?.classList.remove("open");
+    menuToggle?.setAttribute("aria-expanded", "false");
+    menuToggle?.setAttribute("aria-label", "Open navigation menu");
   };
 
-  if (menuToggle && navLinks) {
-    menuToggle.addEventListener('click', () => {
-      const open = navLinks.classList.toggle('active');
-      setBars(open);
-    });
+  menuToggle?.addEventListener("click", () => {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+    siteNav?.classList.toggle("open", !isOpen);
+  });
 
-    document.querySelectorAll('.nav-item').forEach(item => {
-      item.addEventListener('click', () => {
-        navLinks.classList.remove('active');
-        setBars(false);
+  siteNav?.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  const updateScrollState = () => {
+    header?.classList.toggle("scrolled", window.scrollY > 12);
+    const marker = window.scrollY + 150;
+    let current = "home";
+    sections.forEach(section => {
+      if (section.offsetTop <= marker) current = section.id;
+    });
+    navLinks.forEach(link => {
+      const active = link.getAttribute("href") === `#${current}`;
+      link.classList.toggle("active", active);
+    });
+  };
+  window.addEventListener("scroll", updateScrollState, { passive: true });
+  updateScrollState();
+
+  const revealItems = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          obs.unobserve(entry.target);
+        }
       });
-    });
+    }, { threshold: 0.12 });
+    revealItems.forEach(item => observer.observe(item));
+  } else {
+    revealItems.forEach(item => item.classList.add("visible"));
   }
-
-  // Scroll reveal
-  const revealItems = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('show');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-
-  revealItems.forEach(item => observer.observe(item));
 });
