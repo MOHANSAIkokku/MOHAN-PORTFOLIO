@@ -1,262 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kokku Nagamohansai | Portfolio</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600;700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Kokku Nagamohansai — AI/ML engineering undergraduate building intelligent, practical solutions.">
+  <meta name="theme-color" content="#F3EBDD">
+  <title>Kokku Nagamohansai | AI/ML Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-
 <body>
-    <header class="navbar">
-        <div class="wrap nav-container">
-            <a href="#about" class="logo">KOKKU NAGAMOHANSAI<span>.</span></a>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="KOKKU NAGAMOHANSAI  home">KN<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
 
-            <nav class="nav-links" id="navLinks">
-                <a href="#about" class="nav-item">About</a>
-                <a href="#skills" class="nav-item">Skills</a>
-                <a href="#projects" class="nav-item">Projects</a>
-                <a href="#education" class="nav-item">Education</a>
-                <a href="#contact" class="nav-item btn-cta">Let's Talk</a>
-            </nav>
-
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+  <main>
+    <!-- 01 / HERO -->
+    <section class="hero section" id="home">
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> AI / ML ENGINEERING UNDERGRADUATE</p>
+          <h1>Building useful<br>things with <em>intelligence.</em></h1>
+          <p class="hero-intro">I'm <strong>Kokku Nagamohansai</strong> — an AI/ML undergraduate passionate about machine learning, NLP, and automation. I turn ideas and data into practical, scalable solutions.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#projects">Explore my work <span>↘</span></a>
+            <a class="text-link" href="mailto:nagamohansaikokku@gmail.com">Get in touch <span>↗</span></a>
+          </div>
+          <div class="hero-footnote"><span>BASED IN</span> Vijayawada, India</div>
         </div>
-    </header>
-
-    <main>
-        <!-- HERO -->
-        <section id="about" class="hero">
-            <div class="wrap hero-grid">
-                <div class="hero-text reveal">
-                    <span class="hero-badge">AI / ML Engineering Undergraduate</span>
-                    <h1 class="hero-title">Building scalable solutions with <em>AI</em> &amp; machine learning.</h1>
-                    <p class="hero-bio">
-                        I’m Kokku Nagamohansai, an AI/ML undergraduate passionate about designing intelligent systems
-                        through machine learning, NLP, and automation. I aim to create efficient, scalable solutions
-                        that deliver meaningful outcomes in real-world environments.
-                    </p>
-
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn btn-accent">Explore Projects &rarr;</a>
-                        <a href="https://github.com/MOHANSAIkokku" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-outline">GitHub Profile</a>
-                    </div>
-                </div>
-
-                <aside class="hero-card reveal">
-                    <div class="mini-card">
-                        <span class="mono-label">Focus Areas</span>
-                        <h3>ML, NLP, Automation</h3>
-                        <p>Developing practical solutions through the integration of data, machine learning models, and
-                            software engineering.</p>
-                    </div>
-
-                    <div class="stats-grid">
-                        <div class="stat-box">
-                            <strong>4+</strong>
-                            <span>Core Projects</span>
-                        </div>
-                        <div class="stat-box stat-accent">
-                            <strong>AI</strong>
-                            <span>Driven Build Style</span>
-                        </div>
-                    </div>
-                </aside>
-            </div>
-        </section>
-
-        <!-- MARQUEE -->
-        <div class="marquee" aria-hidden="true">
-            <div class="marquee-track">
-                <span>Machine Learning</span><span class="dot">✦</span>
-                <span>NLP</span><span class="dot">✦</span>
-                <span>Automation</span><span class="dot">✦</span>
-                <span>Deep Learning</span><span class="dot">✦</span>
-                <span>Python</span><span class="dot">✦</span>
-                <span>Machine Learning</span><span class="dot">✦</span>
-                <span>NLP</span><span class="dot">✦</span>
-                <span>Automation</span><span class="dot">✦</span>
-                <span>Deep Learning</span><span class="dot">✦</span>
-                <span>Python</span><span class="dot">✦</span>
-            </div>
+        <div class="hero-art reveal" aria-label="Decorative abstract AI-inspired graphic">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="core"><span>AI</span><small>THINK · BUILD · LEARN</small></div>
+          <span class="float-label label-top">MACHINE LEARNING</span>
+          <span class="float-label label-right">NLP / DATA</span>
+          <span class="float-label label-bottom">AUTOMATION</span>
+          <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
         </div>
+      </div>
+      <div class="container hero-bottom">
+        <span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 05</span>
+      </div>
+    </section>
 
-        <!-- SKILLS -->
-        <section id="skills" class="section section-ice">
-            <div class="wrap">
-                <div class="section-header reveal">
-                    <span class="mono-label">01 — Capabilities</span>
-                    <h2 class="section-title">Technical Expertise</h2>
-                </div>
-
-                <div class="skills-grid">
-                    <div class="skill-category reveal">
-                        <h3>Languages</h3>
-                        <div class="skill-tags">
-                            <span>Python</span><span>C</span><span>SQL</span><span>JavaScript</span><span>HTML</span><span>CSS</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category reveal">
-                        <h3>Machine Learning &amp; AI</h3>
-                        <div class="skill-tags">
-                            <span>Scikit-learn</span><span>TensorFlow</span><span>Keras</span><span>NumPy</span><span>Pandas</span><span>SciPy</span><span>PyTorch</span><span>NLP</span><span>TF-IDF</span><span>LSTM</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category reveal">
-                        <h3>Databases &amp; Cloud</h3>
-                        <div class="skill-tags">
-                            <span>MySQL</span><span>MongoDB</span><span>AWS</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category reveal">
-                        <h3>Tools &amp; Workflow</h3>
-                        <div class="skill-tags">
-                            <span>Git</span><span>VS Code</span><span>Jupyter</span><span>Colab</span><span>AI
-                                Coding</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="projects" class="section section-navy">
-            <div class="wrap">
-                <div class="section-header reveal">
-                    <span class="mono-label label-accent">02 — Portfolio</span>
-                    <h2 class="section-title">Featured Projects</h2>
-                </div>
-
-                <div class="projects-grid">
-                    <article class="project-card reveal">
-                        <span class="project-num">01</span>
-                        <span class="project-meta">Python • Automation</span>
-                        <h3>Jarvis — Voice Assistant</h3>
-                        <p>Built a local automation assistant for application launching, voice-triggered tasks, and file
-                            workflow support.</p>
-                        <div class="project-impact">Improved workflow speed with voice-based automation.</div>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <span class="project-num">02</span>
-                        <span class="project-meta">Deep Learning • Keras</span>
-                        <h3>Stock Market Trend Forecaster</h3>
-                        <p>Developed an LSTM-based model to analyze historical price sequences and predict direction
-                            trends.</p>
-                        <a href="https://github.com/MOHANSAIkokku/Stock-Market-Trend-Forecaster" target="_blank"
-                            rel="noopener noreferrer" class="btn btn-small">View Project &nearr;</a>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <span class="project-num">03</span>
-                        <span class="project-meta">NLP • Scikit-learn</span>
-                        <h3>Fake News Detection</h3>
-                        <p>Created a text classification pipeline using TF-IDF and machine learning models to classify
-                            unreliable content.</p>
-                        <span class="btn btn-small btn-disabled">Link coming soon</span>
-                    </article>
-
-                    <article class="project-card reveal">
-                        <span class="project-num">04</span>
-                        <span class="project-meta">Predictive Analytics • ML</span>
-                        <h3>Heart Disease Classifier</h3>
-                        <p>Built a model to assess health-risk indicators from structured patient data using supervised
-                            learning.</p>
-                        <a href="https://github.com/MOHANSAIkokku/Heart-Disease-Prediction" target="_blank"
-                            rel="noopener noreferrer" class="btn btn-small">View Project &nearr;</a>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- EDUCATION -->
-        <section id="education" class="section section-ice">
-            <div class="wrap">
-                <div class="section-header reveal">
-                    <span class="mono-label">03 — Timeline</span>
-                    <h2 class="section-title">Education</h2>
-                </div>
-
-                <div class="education-layout">
-                    <div class="timeline reveal">
-                        <div class="timeline-node">
-                            <span class="node-date">Currently in 4th Year</span>
-                            <h4>B.Tech in Artificial Intelligence &amp; Machine Learning</h4>
-                            <p class="node-desc">DVR &amp; Dr. HS MIC College of Technology, Vijayawada | CGPA: 7.8/10
-                            </p>
-                        </div>
-
-                        <div class="timeline-node">
-                            <span class="node-date">Current Focus</span>
-                            <h4>Machine Learning, NLP, and Intelligent Apps</h4>
-                            <p class="node-desc">Building machine learning projects in prediction, automation, and
-                                data-driven applications.</p>
-                        </div>
-                    </div>
-
-                    <aside class="highlights-card reveal">
-                        <h3>Highlights</h3>
-                        <ul class="highlight-list">
-                            <li>
-                                <strong>Projects</strong>
-                                <span>Forecasting, NLP, healthcare prediction, automation</span>
-                            </li>
-                            <li>
-                                <strong>Tech Stack</strong>
-                                <span>Python, SQL, JavaScript, HTML, CSS</span>
-                            </li>
-                            <li>
-                                <strong>Tools</strong>
-                                <span>Git, VS Code, Jupyter, Colab</span>
-                            </li>
-                        </ul>
-                    </aside>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="contact">
-            <div class="wrap reveal">
-                <span class="mono-label">04 — Contact</span>
-                <h2>Let’s create something useful and intelligent.</h2>
-                <p>Open to internships, collaborations, and AI/ML opportunities.</p>
-                <a href="mailto:nagamohansaikokku@gmail.com" class="email-link">nagamohansaikokku@gmail.com</a>
-
-                <div class="social-links">
-                    <a href="https://github.com/MOHANSAIkokku" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/kokku-mohansai-109622323?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                        target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="#" target="_blank" rel="noopener noreferrer">Resume</a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="main-footer">
-        <div class="wrap">
-            <p>© Kokku Nagamohansai</p>
-            <a href="#about">Back to top ↑</a>
+    <!-- 02 / ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / A LITTLE ABOUT ME</p>
+          <h2>Curious by nature.<br><em>Builder by choice.</em></h2>
         </div>
-    </footer>
+        <div class="about-grid">
+          <div class="about-main reveal">
+            <p class="lead">I enjoy exploring how intelligent systems can solve everyday problems and make technology more useful.</p>
+            <p>My interests sit at the intersection of machine learning, natural language processing, and software development. I like working through the full process — understanding a problem, preparing data, building a model, and shaping it into something people can use.</p>
+            <p>I'm focused on strengthening my engineering skills and creating efficient solutions with real-world value.</p>
+          </div>
+          <aside class="education-card reveal">
+            <span class="card-kicker">EDUCATION</span>
+            <div class="education-mark">B.Tech <span>AI &amp; ML</span></div>
+            <h3>DVR &amp; Dr. HS MIC College of Technology</h3>
+            <p>Vijayawada, Andhra Pradesh</p>
+            <div class="education-meta"><span>Currently in 4th year</span><strong>CGPA 7.8 / 10</strong></div>
+          </aside>
+        </div>
+        <div class="about-stats reveal">
+          <div><strong>04<span>+</span></strong><small>PROJECT AREAS</small></div>
+          <div><strong>AI<span>/</span>ML</strong><small>PRIMARY FOCUS</small></div>
+          <div><strong>∞</strong><small>THINGS TO LEARN</small></div>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- 03 / SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / MY TOOLKIT</p>
+          <h2>Skills &amp; <em>technologies.</em></h2>
+          <p class="section-subtitle">Tools and technologies I use to explore ideas and build solutions.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <span class="skill-index">01</span><div class="skill-icon">⌘</div>
+            <h3>Programming</h3><p>Languages and foundations for building applications.</p>
+            <div class="tags"><span>Python</span><span>C</span><span>SQL</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-index">02</span><div class="skill-icon">◈</div>
+            <h3>Machine Learning &amp; AI</h3><p>Working with data, models, and intelligent systems.</p>
+            <div class="tags"><span>Scikit-learn</span><span>TensorFlow</span><span>Keras</span><span>PyTorch</span><span>NumPy</span><span>Pandas</span><span>SciPy</span><span>NLP</span><span>TF-IDF</span><span>LSTM</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-index">03</span><div class="skill-icon">▦</div>
+            <h3>Data &amp; Cloud</h3><p>Storing, organizing, and working with information.</p>
+            <div class="tags"><span>MySQL</span><span>MongoDB</span><span>AWS</span></div>
+          </article>
+          <article class="skill-card reveal">
+            <span class="skill-index">04</span><div class="skill-icon">↗</div>
+            <h3>Tools &amp; Workflow</h3><p>Tools that support experimentation and development.</p>
+            <div class="tags"><span>Git</span><span>VS Code</span><span>Jupyter</span><span>Google Colab</span><span>AI Coding</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading projects-heading reveal">
+          <div><p class="eyebrow">04 / SELECTED WORK</p><h2>Ideas turned into <em>projects.</em></h2></div>
+          <p class="section-subtitle">A selection of projects exploring automation, forecasting, language, and predictive analytics.</p>
+        </div>
+        <div class="projects-list">
+          <article class="project-row reveal">
+            <span class="project-number">01</span><div class="project-content">
+              <p class="project-type">PYTHON · AUTOMATION</p><h3>Jarvis — Voice Assistant</h3>
+              <p>Built a local automation assistant for application launching, voice-triggered tasks, and file workflow support.</p>
+              <div class="project-tags"><span>Python</span><span>Voice Automation</span></div>
+            </div><span class="project-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="project-row reveal">
+            <span class="project-number">02</span><div class="project-content">
+              <p class="project-type">DEEP LEARNING · KERAS</p><h3>Stock Market Trend Forecaster</h3>
+              <p>Developed an LSTM-based model to analyze historical price sequences and predict direction trends.</p>
+              <div class="project-tags"><span>Python</span><span>LSTM</span><span>TensorFlow / Keras</span></div>
+            </div><a class="project-arrow" href="https://github.com/MOHANSAIkokku/Stock-Market-Trend-Forecaster" target="_blank" rel="noopener noreferrer" aria-label="View Stock Market Trend Forecaster on GitHub">↗</a>
+          </article>
+          <article class="project-row reveal">
+            <span class="project-number">03</span><div class="project-content">
+              <p class="project-type">NLP · SCIKIT-LEARN</p><h3>Fake News Detection</h3>
+              <p>Created a text-classification pipeline using TF-IDF and machine learning models to classify unreliable content.</p>
+              <div class="project-tags"><span>NLP</span><span>TF-IDF</span><span>Machine Learning</span></div>
+            </div><span class="project-status">LINK COMING SOON</span>
+          </article>
+          <article class="project-row reveal">
+            <span class="project-number">04</span><div class="project-content">
+              <p class="project-type">PREDICTIVE ANALYTICS · ML</p><h3>Heart Disease Classifier</h3>
+              <p>Built a model to assess health-risk indicators from structured patient data using supervised learning.</p>
+              <div class="project-tags"><span>Python</span><span>Scikit-learn</span><span>Predictive Analytics</span></div>
+            </div><a class="project-arrow" href="https://github.com/MOHANSAIkokku/Heart-Disease-Prediction" target="_blank" rel="noopener noreferrer" aria-label="View Heart Disease Classifier on GitHub">↗</a>
+          </article>
+        </div>
+        <div class="github-cta reveal"><span>More code and experiments</span><a href="https://github.com/MOHANSAIkokku" target="_blank" rel="noopener noreferrer">Explore GitHub ↗</a></div>
+      </div>
+    </section>
+
+    <!-- 05 / CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner reveal">
+        <p class="eyebrow">05 / START A CONVERSATION</p>
+        <h2>Have an idea?<br><em>Let's build something.</em></h2>
+        <p class="contact-copy">I'm open to internships, collaborations, and opportunities to work on meaningful AI/ML projects.</p>
+        <a class="contact-email" href="mailto:nagamohansaikokku@gmail.com">nagamohansaikokku@gmail.com <span>↗</span></a>
+        <div class="contact-socials">
+          <a href="https://github.com/MOHANSAIkokku" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/kokku-mohansai-109622323/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div class="contact-decoration" aria-hidden="true">LET'S CONNECT · LET'S CONNECT ·</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="footer-brand" href="#home">KN<span>.</span></a><p>© <span id="year"></span> Kokku Nagamohansai. Built with curiosity.</p><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
 </body>
-
 </html>
